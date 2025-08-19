@@ -27,19 +27,6 @@
       }
     },
     {
-      "name": "Dupemap",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "dupemap",
-      "metadata": {
-        "files": [
-          "src/main/data/better_cartography/recipe/dupemap.json",
-          "src/main/data/better_cartography/advancement/recipes/dupemap.json"
-        ]
-      }
-    },
-    {
       "name": "Dupeemptymap",
       "type": "recipe",
       "compiles": true,
