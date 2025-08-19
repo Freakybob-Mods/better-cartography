@@ -1,0 +1,87 @@
+{
+  "mod_elements": [
+    {
+      "name": "Map",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "map",
+      "metadata": {
+        "files": [
+          "src/main/data/better_cartography/recipe/map.json",
+          "src/main/data/better_cartography/advancement/recipes/map.json"
+        ]
+      }
+    },
+    {
+      "name": "Dupepaper",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dupepaper",
+      "metadata": {
+        "files": [
+          "src/main/data/better_cartography/recipe/dupepaper.json",
+          "src/main/data/better_cartography/advancement/recipes/dupepaper.json"
+        ]
+      }
+    },
+    {
+      "name": "Dupemap",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dupemap",
+      "metadata": {
+        "files": [
+          "src/main/data/better_cartography/recipe/dupemap.json",
+          "src/main/data/better_cartography/advancement/recipes/dupemap.json"
+        ]
+      }
+    },
+    {
+      "name": "Dupeemptymap",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dupeemptymap",
+      "metadata": {
+        "files": [
+          "src/main/data/better_cartography/recipe/dupeemptymap.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "better_cartography",
+    "modName": "Better Cartography",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "datapack-1.21.4",
+    "modElementsPackage": "net.mcreator.bettercartography"
+  },
+  "mcreatorVersion": 202500228610
+}
