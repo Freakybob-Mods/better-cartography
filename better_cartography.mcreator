@@ -37,6 +37,19 @@
           "src/main/data/better_cartography/recipe/dupeemptymap.json"
         ]
       }
+    },
+    {
+      "name": "Nametag",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nametag",
+      "metadata": {
+        "files": [
+          "src/main/data/better_cartography/recipe/nametag.json",
+          "src/main/data/better_cartography/advancement/recipes/nametag.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
